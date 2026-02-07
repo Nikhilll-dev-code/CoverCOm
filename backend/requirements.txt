@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+groq
+midiutil==1.2.1
+midi2audio==0.1.1
+numpy==1.26.4
+fastapi
+uvicorn
+requests
+python-dotenv
+groq
+pydantic
